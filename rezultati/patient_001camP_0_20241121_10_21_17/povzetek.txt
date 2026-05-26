@@ -1,0 +1,10 @@
+video: /data/Data/patient_001/patient_001camP_0_20241121_10_21_17.mp4
+fps: 25.0
+st_framov: 686
+veljavnih_framov: 637
+mm_na_piksel: 1.0047712453242266
+st_kalibracijskih_framov: 30
+skupna_pot_mm: 4756.740674491312
+max_hitrost_mm_s: 812.7191141221277
+povp_hitrost_mm_s: 177.63319728123514
+max_pospesek_mm_s2: 4910.393917088582

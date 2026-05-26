@@ -1,0 +1,10 @@
+video: /data/Data/patient_022/patient_022camP_0_20230907_14_06_19.mp4
+fps: 25.0
+st_framov: 1697
+veljavnih_framov: 1682
+mm_na_piksel: 1.1767353952663966
+st_kalibracijskih_framov: 30
+skupna_pot_mm: 6486.334209127625
+max_hitrost_mm_s: 486.3931214511636
+povp_hitrost_mm_s: 96.920536985977
+max_pospesek_mm_s2: 3377.2912300576872

@@ -1,0 +1,14 @@
+# slike
+*.jpg
+*.png
+
+# videi
+*.mp4
+*.avi
+
+# python
+__pycache__/
+*.pyc
+
+# outputi
+vzorci/
